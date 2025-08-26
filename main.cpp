@@ -1,3 +1,14 @@
 #include <iostream>
 
-int main() { std::cout << "Hello World!\n"; }
+using namespace std;
+
+int main() {
+  char first, middle, last;
+  first = 'S';
+  middle = 'A';
+  last = 'W';
+
+  cout << first << middle << last;
+  return 0;
+  
+}
